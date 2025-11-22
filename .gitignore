@@ -1,0 +1,15 @@
+data/
+models/
+venv/
+__pycache__/
+driver_sessions.db
+*.tflite
+*.h5
+*.wav
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.mp4
+*.avi
+*.mkv
